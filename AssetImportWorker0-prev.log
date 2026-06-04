@@ -1,0 +1,1103 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MSI" at "2026-06-03T11:38:25.0116343Z"
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 32586 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-03T11:38:25Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/MK3/My project/My project
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+60108
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/MK3/My project/My project
+C:/MK3/My project/My project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [7436]  Target information:
+
+Player connection [7436]  * "[IP] 192.168.228.1 [Port] 0 [Flags] 2 [Guid] 1354939273 [EditorId] 1354939273 [Version] 1048832 [Id] WindowsEditor(7,V) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7436] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7436] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Active build profile path: `Assets/Settings/Build Profiles/Windows.asset`
+Got setting from build profile YAML, name `m_BuildTarget`, value `19`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Refreshing native plugins compatible for Editor in 12.28 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/MK3/My project/My project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3964 MB
+    Driver:   32.0.15.8129
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56532
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004445 seconds.
+- Loaded All Assemblies, in  1.129 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.086 seconds
+Domain Reload Profiling: 2212ms
+	BeginReloadAssembly (564ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (92ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (361ms)
+		LoadAssemblies (557ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (355ms)
+			TypeCache.Refresh (352ms)
+				TypeCache.ScanAssembly (324ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1087ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (970ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (147ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (211ms)
+			ProcessInitializeOnLoadAttributes (436ms)
+			ProcessInitializeOnLoadMethodAttributes (165ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Got setting from build profile YAML, name `m_Development`, value `0`
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              316c1e42dbba43a99d77761ed248e7dd
+  Correlation Id:          b3e2a6ba7ff260fb0d5eafd7c21dcf32
+  External correlation Id: 937675180594591600
+  Machine Id:              SWR5xHcDpfFAvaXyrX+yzR4UAm8=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-MSI" (connect: 0.00s, validation: 0.00s, handshake: 4.73s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-MSI-notifications" at "2026-06-03T11:38:29.7414616Z"
+[Licensing::Module] Licensing Background thread has ended after 4.73s
+[Licensing::Module] Licensing is initialized (took 0.78s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968374989177-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  2.083 seconds
+Refreshing native plugins compatible for Editor in 2.77 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 3.68 ms, found 5 plugins.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
+	UnityEngine.PathTracing.Core.WorldRenderPipelineResources, Unity.PathTracing.Runtime (1 object)
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.253 seconds
+Domain Reload Profiling: 3330ms
+	BeginReloadAssembly (1145ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (32ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (54ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (802ms)
+		LoadAssemblies (541ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (438ms)
+			TypeCache.Refresh (311ms)
+				TypeCache.ScanAssembly (286ms)
+			BuildScriptInfoCaches (101ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (1253ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1039ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (219ms)
+			ProcessInitializeOnLoadAttributes (534ms)
+			ProcessInitializeOnLoadMethodAttributes (271ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.50 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7333 unused Assets / (5.2 MB). Loaded Objects now: 8140.
+Memory consumption went from 151.1 MB to 145.9 MB.
+Total: 12.677500 ms (FindLiveObjects: 0.965700 ms CreateObjectMapping: 1.736200 ms MarkObjects: 6.715500 ms  DeleteObjects: 3.259200 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 6261.532925 seconds.
+  path: Assets/InputSystem_Actions.inputactions
+  artifactKey: Guid(2bcd2660ca9b64942af0de543d8d7100) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/InputSystem_Actions.inputactions using Guid(2bcd2660ca9b64942af0de543d8d7100) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '34a16dfc632f982493b6295d91a6866d') in 0.0330747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UniversalRenderPipelineGlobalSettings.asset using Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a12301c96be7acefe06fc43294fa8199') in 0.0012241 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/DefaultVolumeProfile.asset
+  artifactKey: Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DefaultVolumeProfile.asset using Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7f13675048e44c3ba3b3d83a279b2b23') in 0.0012304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 95.701191 seconds.
+  path: Assets/Cat_Jump.anim
+  artifactKey: Guid(1ea41edcdbc9b9e439957b4aba320585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Cat_Jump.anim using Guid(1ea41edcdbc9b9e439957b4aba320585) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9dc128c210654928b70e3842fe2ff681') in 0.1367611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Settings/Lit2DSceneTemplate.scenetemplate
+  artifactKey: Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Lit2DSceneTemplate.scenetemplate using Guid(d03ed43fc9d8a4f2e9fa70c1c7916eb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1b763a84972b751254a35c5050212f8f') in 0.0868096 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Free Street Animal Pixel Art/1 Dog/New Animation.anim
+  artifactKey: Guid(6a2140543db557a42a7d7e30fe84d2fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/1 Dog/New Animation.anim using Guid(6a2140543db557a42a7d7e30fe84d2fd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f52489cb9d6c765cad0423171b772f5') in 0.0186138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/_Recovery/0 (3).unity
+  artifactKey: Guid(e62b03eff41463341a2185c0eec841f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Recovery/0 (3).unity using Guid(e62b03eff41463341a2185c0eec841f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '45cd434ff153ac164d90392a87954831') in 0.0229861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Free Street Animal Pixel Art/license.txt
+  artifactKey: Guid(09a066b8b685ec2409a8cf1949cdb6f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/license.txt using Guid(09a066b8b685ec2409a8cf1949cdb6f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f74a622652911970ce0fc25aa2ef64c5') in 0.0149753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/PlayerMovement.cs
+  artifactKey: Guid(63f3d095e14f87f4991f1149f07725f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PlayerMovement.cs using Guid(63f3d095e14f87f4991f1149f07725f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '40d07af0f2f43995adfc329c0aa38565') in 0.0193208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_4/1.png
+  artifactKey: Guid(92e7a4a65b721a54c816774ef96d28b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_4/1.png using Guid(92e7a4a65b721a54c816774ef96d28b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1c9d0a1d89ee7dbfd970412d197e7aaa') in 0.0558702 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/MenuManager.cs
+  artifactKey: Guid(3623942526d9c124383aacf3f5833244) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/MenuManager.cs using Guid(3623942526d9c124383aacf3f5833244) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a658395466bdc86ab6d93b9163b75c30') in 0.0147972 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_2/origbig.png
+  artifactKey: Guid(b0ddd1f16725017459825e93d9b8302a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_2/origbig.png using Guid(b0ddd1f16725017459825e93d9b8302a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '70f716b680118903c9de4030529105ee') in 0.0193617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Final/Social/moon.png
+  artifactKey: Guid(a6be47fb5f1406d4dbdfa0a39c72413b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Final/Social/moon.png using Guid(a6be47fb5f1406d4dbdfa0a39c72413b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1a8c7ab9f2d4259df9f6085a4e04150') in 0.0243966 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_1/7.png
+  artifactKey: Guid(c8ffcc56e59c24a4fa0099e4e4406acc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_1/7.png using Guid(c8ffcc56e59c24a4fa0099e4e4406acc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0c6e4aa93207bd5701503c2d3b299cbb') in 0.0211595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_1/2.png
+  artifactKey: Guid(ac170024015e3774487e4d4363caf004) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_1/2.png using Guid(ac170024015e3774487e4d4363caf004) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e4d78f6fed67e2c39866bdf30e99e2b0') in 0.0215538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_6/orig.png
+  artifactKey: Guid(0832351d460bb9349bc887f80a42ba8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_6/orig.png using Guid(0832351d460bb9349bc887f80a42ba8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '56b2bb28572947e63584662634bcfac9') in 0.0152259 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_6/3.png
+  artifactKey: Guid(1e3ef6d045fb4bc49a5000ec015d39b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_6/3.png using Guid(1e3ef6d045fb4bc49a5000ec015d39b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7dfd48e854eeb27e00a6f55d2bd120b') in 0.0195368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_2/orig.png
+  artifactKey: Guid(394a8e93bd12f3a4e8dc9146c78b0ce0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_2/orig.png using Guid(394a8e93bd12f3a4e8dc9146c78b0ce0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ba37ca6578ed761a4a8d46d5539feb12') in 0.0160811 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Free Street Animal Pixel Art/5 Rat/Death.png
+  artifactKey: Guid(957327d4613b0b045bcb162fef795049) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/5 Rat/Death.png using Guid(957327d4613b0b045bcb162fef795049) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4b185507984c4a3efed2692b806e52e8') in 0.0200397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_5/5.png
+  artifactKey: Guid(2b589de78f9038f4b9e566c8ca1a1045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_5/5.png using Guid(2b589de78f9038f4b9e566c8ca1a1045) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3cd06b8ba56f71ac464b247b6eb003b') in 0.0157892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_4/origbig.png
+  artifactKey: Guid(853014d2b31afbf4396dd31453e21c9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_4/origbig.png using Guid(853014d2b31afbf4396dd31453e21c9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '30de8a082f886b610cad1714c6ae3571') in 0.0190705 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_Recovery/0.unity
+  artifactKey: Guid(1152f122cbc72a54ba001a696d6746d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Recovery/0.unity using Guid(1152f122cbc72a54ba001a696d6746d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '13d651b8e7d299cb93f85c901c8d4d38') in 0.0269267 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_8/1.png
+  artifactKey: Guid(5aa0854fa5f723d408169661f9dc4c48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_8/1.png using Guid(5aa0854fa5f723d408169661f9dc4c48) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f166e8ebb482be103d9b2e48a5e0481') in 0.0205346 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Settings/Renderer2D.asset
+  artifactKey: Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Renderer2D.asset using Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6fd0e1507aebed81acb2b3e57c654be3') in 0.0121195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Final/Background_0.png
+  artifactKey: Guid(4a9cea2a8656fbd4099af9f9724c13eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Final/Background_0.png using Guid(4a9cea2a8656fbd4099af9f9724c13eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '12e8c2edadae866fdb4548a1a073ba98') in 0.0202389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Pixel Art Platformer - Village Props v2.3.0/Texture/TX Village Props.png
+  artifactKey: Guid(4ddb5971698bb794b86ab6850a8c704f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pixel Art Platformer - Village Props v2.3.0/Texture/TX Village Props.png using Guid(4ddb5971698bb794b86ab6850a8c704f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '16fff787cc36ef9a4df857b6f3891431') in 0.231742 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 182
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+  artifactKey: Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc using Guid(3997e2241185407d80309a82f9148466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8dee452d613db7bba3a76dcc65bc6634') in 0.0102184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+  artifactKey: Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc using Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '55ab7a88aff8ff93c58a1a4b9b75c2e2') in 0.0110323 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+  artifactKey: Guid(c334973cef89a9840b0b0c507e0377ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc using Guid(c334973cef89a9840b0b0c507e0377ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9f2ea1a3e1e09c5305e12ccaaca2ee90') in 0.0146163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Free Street Animal Pixel Art/3 Cat/Cat_Idle.anim
+  artifactKey: Guid(df699072a7fc57a419dfddb99df72875) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/3 Cat/Cat_Idle.anim using Guid(df699072a7fc57a419dfddb99df72875) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '64f7b724d2c4b6283288dd2de1f64dad') in 0.0131149 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Visit Myuxen Itch.url
+  artifactKey: Guid(82e7e1f699c926d4a95ba516d402fccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Visit Myuxen Itch.url using Guid(82e7e1f699c926d4a95ba516d402fccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21019ffabab7e7d15b3fc24bbc9ba59d') in 0.0111825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_3/3.png
+  artifactKey: Guid(0f4cab8e8c764bc478b15f3d703f8f99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_3/3.png using Guid(0f4cab8e8c764bc478b15f3d703f8f99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e1862bd6d50aa1a19ead83680d037135') in 0.016455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Free Street Animal Pixel Art/2 Dog 2/Walk.png
+  artifactKey: Guid(2e1193a08b4e2b642a99787c713bbda2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/2 Dog 2/Walk.png using Guid(2e1193a08b4e2b642a99787c713bbda2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15a55fd8a239c0fa8bde0193675d43c3') in 0.0211574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Free Street Animal Pixel Art/3 Cat/Hurt.png
+  artifactKey: Guid(8240b47f1db14a34dbe4bb0fd47b349e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/3 Cat/Hurt.png using Guid(8240b47f1db14a34dbe4bb0fd47b349e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '64d5c2630a448c5a41e32eff03deec8e') in 0.0163769 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+  artifactKey: Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader using Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4f58b1c6aea539350dfb28ddc7944532') in 0.0175108 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+  artifactKey: Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader using Guid(f7ada0af4f174f0694ca6a487b8f543d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21ca412da375a8658bc59b3d06b8bb19') in 0.0101951 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonBurger1.png
+  artifactKey: Guid(c945f875a25afcb40b77d3753733395f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonBurger1.png using Guid(c945f875a25afcb40b77d3753733395f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3fe9035fb500af427d54ff626f8b8098') in 0.0155421 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+  artifactKey: Guid(124c112a6e8f1a54e8b0870e881b56d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph using Guid(124c112a6e8f1a54e8b0870e881b56d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ebcf76ae0fb272700f956bda59b77ddf') in 0.023754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+  artifactKey: Guid(96de908384869cd409c75efa351d5edf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl using Guid(96de908384869cd409c75efa351d5edf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '42b0f26c675a0595df08cb55541b0600') in 0.0099538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/UniversalRenderPipelineGlobalSettings.asset
+  artifactKey: Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/UniversalRenderPipelineGlobalSettings.asset using Guid(93b439a37f63240aca3dd4e01d978a9f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0d0bf1c56377f119550364768fae9567') in 0.0289494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_8/origbig.png
+  artifactKey: Guid(60bffd364a1aecb4b8cc5f3ae5d9ff5b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_8/origbig.png using Guid(60bffd364a1aecb4b8cc5f3ae5d9ff5b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '209d5e2cb07fcaa966908a41a92b409e') in 0.0178777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_7/2.png
+  artifactKey: Guid(ec37d07179726c7428269628d2af00df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_7/2.png using Guid(ec37d07179726c7428269628d2af00df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3a7ffbd0351096abab52e3edef29b7ba') in 0.0193051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Free Street Animal Pixel Art/4 Cat 2/Attack.png
+  artifactKey: Guid(cccc8418e24f726429b65ede7b0299e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/4 Cat 2/Attack.png using Guid(cccc8418e24f726429b65ede7b0299e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '351f9511b86d8e6c293040b700b66428') in 0.019409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonSettings1.png
+  artifactKey: Guid(5b611e266e5f437448ebcf53558045a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonSettings1.png using Guid(5b611e266e5f437448ebcf53558045a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'eee5b7d765298e225f3cc5fc1d1ffa52') in 0.0192599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonPlay1.png
+  artifactKey: Guid(4339747464f04124991f67a298f37f30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonPlay1.png using Guid(4339747464f04124991f67a298f37f30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '20731f44665fa238871c1a7fd2291353') in 0.0158335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonPlay2.png
+  artifactKey: Guid(8a214a309463eb846b70b8f178774d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonPlay2.png using Guid(8a214a309463eb846b70b8f178774d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88e279fdcc232a2854e193ffa758d3ef') in 0.0214817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonClose2.png
+  artifactKey: Guid(5575d67291ddeab4aa3b2d27655737ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonClose2.png using Guid(5575d67291ddeab4aa3b2d27655737ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3b22e06d88f21f56312450fc80a764a0') in 0.0224788 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_5/3.png
+  artifactKey: Guid(fd5d4658a6073bd488ff1220ee605e4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_5/3.png using Guid(fd5d4658a6073bd488ff1220ee605e4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c1033a2e0776a1a20dad2ba1f2c65aef') in 0.0176899 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+  artifactKey: Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt using Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e045d2a64e852a0712751ff030c7d0e6') in 0.0101538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_1/orig.png
+  artifactKey: Guid(17091eea54bdd274fa2c2aab012eb3ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_1/orig.png using Guid(17091eea54bdd274fa2c2aab012eb3ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41ff054511b1120eb7b256e628290ff9') in 0.0189672 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_5/1.png
+  artifactKey: Guid(43ab654f82e67d047bbde423be7151eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_5/1.png using Guid(43ab654f82e67d047bbde423be7151eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b4d77cd3a0b3445dda89fb9bbdbc1f5a') in 0.0196043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonPlay2.png
+  artifactKey: Guid(24330999244d5ac40acfd3a40ec2a08b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonPlay2.png using Guid(24330999244d5ac40acfd3a40ec2a08b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ee74e50b16b69e203e6e46145e3d1bb2') in 0.019164 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller8.png
+  artifactKey: Guid(bc556c1372b6afb449e342727640c007) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller8.png using Guid(bc556c1372b6afb449e342727640c007) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '727b260bc1ccad8a8102dc7cd1ed013c') in 0.0172824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonSettings1.png
+  artifactKey: Guid(da9edc92007262843b803162b60c00ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonSettings1.png using Guid(da9edc92007262843b803162b60c00ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dca3823e2dbc69dfd78d2342b71d8101') in 0.0161056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller6.png
+  artifactKey: Guid(0d45bc807f1cd854692bbf2fb7ed05f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller6.png using Guid(0d45bc807f1cd854692bbf2fb7ed05f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '90696c8c3fc9ef5c360ed594607a37f3') in 0.017663 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+  artifactKey: Guid(bc1ede39bf3643ee8e493720e4259791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader using Guid(bc1ede39bf3643ee8e493720e4259791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8fb576c0aadf2e8765098f8f7fa7ba75') in 0.0108219 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/SampleScene.unity using Guid(8c9cfa26abfee488c85f1582747f6a02) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f76318ef5e609471b3ff61ed8a867b6c') in 0.020632 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonClose1.png
+  artifactKey: Guid(0436990895bcf2a4faa38de8ba30654e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonClose1.png using Guid(0436990895bcf2a4faa38de8ba30654e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '314fea0d00eb7f14902c199996e0c09d') in 0.0161277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+  artifactKey: Guid(0178fcb869bafef4690d177d31d17db8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader using Guid(0178fcb869bafef4690d177d31d17db8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '48ad42d83583b2259e421ba97c17c0f3') in 0.0120953 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f713d4b2d06b5483a80c6706a7122764') in 0.0298041 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Toggles/square1.png
+  artifactKey: Guid(5890c6b95cf27bb44966655917382a2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Toggles/square1.png using Guid(5890c6b95cf27bb44966655917382a2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '53f585c02c6039afeb4fa50921721916') in 0.0139291 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Icons/bush.png
+  artifactKey: Guid(c0d6abf2438ff394b97e9e32ab75b53e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Icons/bush.png using Guid(c0d6abf2438ff394b97e9e32ab75b53e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f59cfbaf2dbe5374c1482ac8d5bfc72c') in 0.0185383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Icons/book.png
+  artifactKey: Guid(d3c9b9eb58984024282c3587290e3927) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Icons/book.png using Guid(d3c9b9eb58984024282c3587290e3927) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '52851be37da261e511f2f442c4e7fb74') in 0.0150869 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Cursors/cursor1.png
+  artifactKey: Guid(a2c484f6d2edcdb40afda692c894d8ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Cursors/cursor1.png using Guid(a2c484f6d2edcdb40afda692c894d8ee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ab36f82e031c1c4403e1971367f281ec') in 0.0149438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonStats2.png
+  artifactKey: Guid(444e65ddce7496a4f94f41373f165466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonStats2.png using Guid(444e65ddce7496a4f94f41373f165466) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '547ccc688a74f9772dabf928583a655d') in 0.0178113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+  artifactKey: Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader using Guid(c8d12adcee749c344b8117cf7c7eb912) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '615f518cf818c8df72ca0ab57bac505e') in 0.0098947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Free Street Animal Pixel Art/7 Bird/Idle.png
+  artifactKey: Guid(848bef5ed91b7824c900f006ff36e427) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/7 Bird/Idle.png using Guid(848bef5ed91b7824c900f006ff36e427) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '284f6f49486987b8b3e61f914ff818b3') in 0.0231506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_3/4.png
+  artifactKey: Guid(917235adb10edf44a98cb32564c6f5b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_3/4.png using Guid(917235adb10edf44a98cb32564c6f5b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a805b241912966a4640d9364d183c2db') in 0.0147962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Free Street Animal Pixel Art/4 Cat 2/Idle.png
+  artifactKey: Guid(5fb6ad3c3474e4d48a188e0acc6d511f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/4 Cat 2/Idle.png using Guid(5fb6ad3c3474e4d48a188e0acc6d511f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7a65a8639fd65e1ca9945e29dc9d88c') in 0.0180645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Settings/Build Profiles/Windows.asset
+  artifactKey: Guid(0a2608f789584244f9b0aa3b13673966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Build Profiles/Windows.asset using Guid(0a2608f789584244f9b0aa3b13673966) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '256c83939b21446992b58989fd7f7714') in 0.0183062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonSettings2.png
+  artifactKey: Guid(f9d57c17447edd943bf2ea924d662d9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonSettings2.png using Guid(f9d57c17447edd943bf2ea924d662d9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b18951d6738668dbaf33d699a7840248') in 0.0151351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Free Street Animal Pixel Art/1 Dog/Walk.png
+  artifactKey: Guid(fb057b9973a2e3e4e88b79fb94bcfa49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/1 Dog/Walk.png using Guid(fb057b9973a2e3e4e88b79fb94bcfa49) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '27032748de5a7c31deee907aa1740bfa') in 0.0207335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonStats1.png
+  artifactKey: Guid(1607a9aa1ef403e4bae67a6ba35a0587) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonStats1.png using Guid(1607a9aa1ef403e4bae67a6ba35a0587) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c7077ea61eb39410527327c7c29e6060') in 0.0190073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_3/origbig.png
+  artifactKey: Guid(7e469950d1c0c524c932af030adf5cce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_3/origbig.png using Guid(7e469950d1c0c524c932af030adf5cce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fd113731ed42c35370dc4b3bd8c4dad7') in 0.0176019 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Final/Salt.png
+  artifactKey: Guid(e76e73df9a1b06c429fe721eccef4464) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Final/Salt.png using Guid(e76e73df9a1b06c429fe721eccef4464) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '301ecd5f591ad7f435633f52ac54ff3a') in 0.017935 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Free Street Animal Pixel Art/1 Dog/Death.png
+  artifactKey: Guid(8585ca62d08448e498265c15a4abc57d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/1 Dog/Death.png using Guid(8585ca62d08448e498265c15a4abc57d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd444e4c994dd4294914903bf804d7722') in 0.0200231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_2/1.png
+  artifactKey: Guid(62ee0c607743e9f4683eab5c9a1a0f01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_2/1.png using Guid(62ee0c607743e9f4683eab5c9a1a0f01) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '85d2cc801628d56fb5ef1e1955352ae6') in 0.0185652 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller10.png
+  artifactKey: Guid(098f283f01f81b64d829df9d84fd2630) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller10.png using Guid(098f283f01f81b64d829df9d84fd2630) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8c899df52ebaffa8934104557b8019a0') in 0.0180593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Toggles/square2.png
+  artifactKey: Guid(f840c07ba6e5897489a7600b05317e93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/OneColor/Toggles/square2.png using Guid(f840c07ba6e5897489a7600b05317e93) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '16c943cd465680330b9c97dfab3ff33a') in 0.0142912 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+  artifactKey: Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader using Guid(1e3b057af24249748ff873be7fafee47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ed1515be63d887a1fb367949494c2e0a') in 0.0121368 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Pixel Art Platformer - Village Props v2.3.0/Pixel Art Platformer - Village Props v2.3.0.unitypackage
+  artifactKey: Guid(9d527b7dd46ea3b4a95721816056bbbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Pixel Art Platformer - Village Props v2.3.0/Pixel Art Platformer - Village Props v2.3.0.unitypackage using Guid(9d527b7dd46ea3b4a95721816056bbbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8f3dc51d6eb8d636845320d28dfce56c') in 0.0109038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Free Street Animal Pixel Art/5 Rat/Idle.png
+  artifactKey: Guid(3c803c9030b4a7942a68a678f184edf2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/5 Rat/Idle.png using Guid(3c803c9030b4a7942a68a678f184edf2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4e64f377c933a1b8c85c6c5d39bf11f6') in 0.0192737 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonStats2.png
+  artifactKey: Guid(e9170f120e6bce349b266a015b2a9079) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Black/buttonStats2.png using Guid(e9170f120e6bce349b266a015b2a9079) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fe30c20fa8512350b7644166170177f2') in 0.0145308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Free Street Animal Pixel Art/1 Dog/Idle.png
+  artifactKey: Guid(7dea45ae18077c3468fc7f4cfc444c4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/1 Dog/Idle.png using Guid(7dea45ae18077c3468fc7f4cfc444c4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd104f58a122bda0695d8372b0974ba71') in 0.0187405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Final/Social/Autor_note.txt
+  artifactKey: Guid(699cf993e9e99964199af109d8811f1a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Final/Social/Autor_note.txt using Guid(699cf993e9e99964199af109d8811f1a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f18425b58663d7edb633e819628509a7') in 0.011987 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_4/4.png
+  artifactKey: Guid(4aa33c2197bf22046a943a1bea1e9286) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_4/4.png using Guid(4aa33c2197bf22046a943a1bea1e9286) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7eb32ee355972453bfafb3563209c63d') in 0.0181312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonBurger2.png
+  artifactKey: Guid(621c2df373198f541bfb1556fee3448e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Green/buttonBurger2.png using Guid(621c2df373198f541bfb1556fee3448e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49438f19b5293cae774e202589fdf1a7') in 0.0197483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Free Street Animal Pixel Art/2 Dog 2/Idle.png
+  artifactKey: Guid(793dbdaaa1faaab4485982fc5f21fcd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/2 Dog 2/Idle.png using Guid(793dbdaaa1faaab4485982fc5f21fcd5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '35b9c9401484002ce05f3fb86f1d3dec') in 0.0168444 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_7/orig.png
+  artifactKey: Guid(45beb1c3241393842859b2d3ad9a969a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_7/orig.png using Guid(45beb1c3241393842859b2d3ad9a969a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fad7246712eb454f937f985cfe38657a') in 0.0167833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller9.png
+  artifactKey: Guid(4bc6e212506ae3a4e89ab76ee7e66789) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller9.png using Guid(4bc6e212506ae3a4e89ab76ee7e66789) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dc9960dc7b299f6e1f2160ad9c8c9480') in 0.0141848 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_3/1.png
+  artifactKey: Guid(f6cbf2ff9b0dfc3418cc87fa5eead08d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_3/1.png using Guid(f6cbf2ff9b0dfc3418cc87fa5eead08d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a9e9205063af8c5f7906778b0027d357') in 0.0138459 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Free Street Animal Pixel Art/8 Bird 2/Death.png
+  artifactKey: Guid(9ac088c49759a6a4695e2a6ff39da964) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/8 Bird 2/Death.png using Guid(9ac088c49759a6a4695e2a6ff39da964) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5ffec3bdb1392689689cb8eb579565c4') in 0.0185501 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Free Street Animal Pixel Art/7 Bird/New Animation.anim
+  artifactKey: Guid(39e860afff97d5f41b29a719999cd4aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/7 Bird/New Animation.anim using Guid(39e860afff97d5f41b29a719999cd4aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b9fc60379d03e77e74d47c8a91b76a00') in 0.0118466 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Free Street Animal Pixel Art/8 Bird 2/Idle.png
+  artifactKey: Guid(3abb22d4ff42ceb469b69c5243a9e1af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/8 Bird 2/Idle.png using Guid(3abb22d4ff42ceb469b69c5243a9e1af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'efaffcd708b25b5b3b34271fb51c42c9') in 0.0193708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/_Recovery/0 (1).unity
+  artifactKey: Guid(f81da112aa845d940a9df47fe9e8ed82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Recovery/0 (1).unity using Guid(f81da112aa845d940a9df47fe9e8ed82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '91a93875163afdcd59ac212a04e6c5d1') in 0.0276597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/TextMesh Pro/Resources/TMP Settings.asset
+  artifactKey: Guid(3f5b5dff67a942289a9defa416b206f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/TMP Settings.asset using Guid(3f5b5dff67a942289a9defa416b206f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4668195c869159fa36eb1ac69c52647f') in 0.0333251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_4/3.png
+  artifactKey: Guid(fbb851fc6a0004e4396d7ca180e2bc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_4/3.png using Guid(fbb851fc6a0004e4396d7ca180e2bc70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '06776d33fbc16090ab00c53a09cc1dcd') in 0.0157151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Free Street Animal Pixel Art/1 Dog/Idle_0 (1).controller
+  artifactKey: Guid(53c7d786c6b19c1448aa2fe16ce2326b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Free Street Animal Pixel Art/1 Dog/Idle_0 (1).controller using Guid(53c7d786c6b19c1448aa2fe16ce2326b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '16322b539aaa280c14a2d1d434ef85de') in 0.0131498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/License.txt
+  artifactKey: Guid(9ec0656b5c846134c9fdf120ca83d47f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/License.txt using Guid(9ec0656b5c846134c9fdf120ca83d47f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '61342dd337f76edb06170de76edd9a9f') in 0.0113482 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_8/orig.png
+  artifactKey: Guid(74c1f648638d04c40afe2f1ca608c4b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_8/orig.png using Guid(74c1f648638d04c40afe2f1ca608c4b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7d339d923cfe95b6bd186cd71c15659c') in 0.0198575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_3/orig.png
+  artifactKey: Guid(524bf26d5f1129c42ae36952fd98e581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_3/orig.png using Guid(524bf26d5f1129c42ae36952fd98e581) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cb0fb874bfad6a7525155559d55aa0e6') in 0.0146498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Nature Landscapes Free Pixel Art/nature_1/3.png
+  artifactKey: Guid(9aea20a62c01e5348aaf529934b55b9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Nature Landscapes Free Pixel Art/nature_1/3.png using Guid(9aea20a62c01e5348aaf529934b55b9a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2802e7f21f30ed422cb937702ce226b2') in 0.0159017 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/_Recovery/0 (2).unity
+  artifactKey: Guid(166d2c922a7db8f44ab728a3fe637fcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Recovery/0 (2).unity using Guid(166d2c922a7db8f44ab728a3fe637fcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '03ef63892147c11f23ebe00f87fd8d31') in 0.0227176 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller3.png
+  artifactKey: Guid(b455b456817a90b4cb553a9526b070f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/Adventure_UI_Pixel_Asset_Pack_Free_Myuxen/PlayerBars/barFiller3.png using Guid(b455b456817a90b4cb553a9526b070f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '661a10d5e9cd18973b598a072653896e') in 0.0178892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.884739 seconds.
+  path: Assets/Free Street Animal Pixel Art/7 Bird/Hurt.png
+  artifactKey: Guid(88e8a4ad0e99ec54caadf3f0607476d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Free Street Animal Pixel Art/7 Bird/Hurt.png using Guid(88e8a4ad0e99ec54caadf3f0607476d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7bac824cb320d7ea4aad9c60ddcb6f7d') in 0.0715278 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Free Street Animal Pixel Art/7 Bird/Walk.png
+  artifactKey: Guid(21a9bde3e3e22b3469d0f41ae512efd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Free Street Animal Pixel Art/7 Bird/Walk.png using Guid(21a9bde3e3e22b3469d0f41ae512efd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dbcfa4019706c782e3130a0793f8813f') in 0.0437759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 37.895179 seconds.
+  path: Assets/Final/Background_1.png
+  artifactKey: Guid(98d58ea08c2d7fb488e36d9669d4d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Final/Background_1.png using Guid(98d58ea08c2d7fb488e36d9669d4d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c3e4e10bd4d6f21131cc35d4da2a7552') in 0.0315828 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Final/Grass_background_1.png
+  artifactKey: Guid(47d0c5901adf169449b7a504052121fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Final/Grass_background_1.png using Guid(47d0c5901adf169449b7a504052121fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e1c92777ee1f9b5f36b2549a0a7ea9d8') in 0.0270105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.880476 seconds.
+  path: Assets/Free Street Animal Pixel Art/6 Rat 2/Hurt.png
+  artifactKey: Guid(8e8bbc6c29ac6494389c4d6f7466c00c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Free Street Animal Pixel Art/6 Rat 2/Hurt.png using Guid(8e8bbc6c29ac6494389c4d6f7466c00c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4640665d0faab6214a5065078421b965') in 0.0365317 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.731273 seconds.
+  path: Assets/Final/Social/test_1.png
+  artifactKey: Guid(2e7ee01f620cc4143986078b4d7fafba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Final/Social/test_1.png using Guid(2e7ee01f620cc4143986078b4d7fafba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6cc3a1153643bf2f79861d4ef8aaaf31') in 0.0277142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
